@@ -71,18 +71,6 @@ export const AboutSection: React.FC = () => {
           <div ref={phoneRef} className="lg:col-span-5 flex justify-center relative">
             {/* Phone Outer Shell */}
             <div className="relative w-full max-w-[320px] sm:max-w-[340px] bg-[#0E0F12] border border-[#27282F] rounded-[44px] p-4 shadow-[0_25px_60px_rgba(0,0,0,0.9)] transition-all hover:border-[#F07528]/40">
-              
-              {/* Floating Top Pill: "214 treinando agora" */}
-              <div className="absolute -top-4 -left-4 sm:-left-6 z-20 bg-[#16181D]/95 backdrop-blur-md border border-[#2D2F38] rounded-full px-3.5 py-1.5 flex items-center gap-2 text-xs font-mono shadow-2xl">
-                <span className="relative flex h-2.5 w-2.5">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F07528] opacity-75" />
-                  <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#F07528]" />
-                </span>
-                <span className="text-[#E4E4E7] font-medium">
-                  <strong className="text-[#F07528] font-bold">214</strong> treinando agora
-                </span>
-              </div>
-
               {/* Speaker / Camera Notch */}
               <div className="w-20 h-1.5 bg-[#20222A] rounded-full mx-auto mb-4" />
 
